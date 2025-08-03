@@ -1,0 +1,72 @@
+# Unity Folders
+# https://git-scm.com/docs/gitignore
+# A leading slash matches the beginning of the pathname.
+
+# Would like to keep /Logs/ untracked to remove, but since 2020 Unity will keep /Logs/ contents opened and unable to remove
+/Logs/
+/Temp/
+/Library/
+ServerData/
+# Added in Unity 2020, shall be ignored according to Aras
+# https://forum.unity.com/threads/whats-the-usersettings-directory.754436/#post-5029937
+/UserSettings/
+
+# Unity Generated Solution files
+/*.sln
+/*.csproj
+/*.csproj.user
+
+# Visual Studio DB
+/.vs/
+
+# ReSharper Personal Config
+/*.DotSettings.user
+
+# Visual Studio Code
+/.vscode/
+/obj/
+
+# Rider
+/.idea/
+/Assets/Plugins/Editor/JetBrains/
+/Assets/Plugins/Editor/JetBrains.meta
+
+# MonoDevelop
+/*.userprefs
+
+# Naninovel
+.nani/
+.nani/Bridging/
+Metadata.xml
+Metadata.xml.meta
+
+# Windows File Explorer Thumbnail Cache
+Thumbs.db
+# Mac Finder Cache
+.DS_Store
+# These should be ignored by default global gitignore, but from time to time we got these from packages or other sources
+.favorites.json
+
+# Art assets to ignore
+Assets/Resources/Creating/
+Assets/Resources/DOTweenSettings.asset
+Assets/Resources/DOTweenSettings.asset.meta
+Assets/TaiwanStreet/
+Assets/Plugins/Asset Cleaner/
+Assets/Plugins/Demigiant/
+Assets/Plugins/FlatKit/
+Assets/Plugins/FlexibleCelShader/
+Assets/Temps/
+Assets/Plugins/Asset Cleaner.meta
+Assets/Plugins/Demigiant.meta
+Assets/Plugins/FlatKit.meta
+Assets/Plugins/FlexibleCelShader.meta
+
+.fake
+Assets/SDK/bin
+Assets/SDK/obj
+SDK.csproj
+
+# ignore
+Assets/Resources/ScriptableData/BuildSettings.asset
+Assets/Resources/ScriptableData/BuildSettings.asset.meta
